@@ -27,16 +27,6 @@ This project was created as a practice project to better understand state manage
 
 ---
 
-## Project Structure
-src/
-├── components/ # UI components
-├── selector/ # Derived state selectors
-├── store/ # Zustand stores
-├── types/ # TypeScript types
-├── App.tsx
-└── main.tsx
----
-
 ## Getting Started
 
 ### 1. Install dependencies
