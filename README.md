@@ -63,3 +63,7 @@ This is a learning project, but the structure is kept close to a real-world smal
 ## License
 
 This project is open for learning and personal use.
+
+## Live Demo
+
+👉 https://todo-app-with-zustand-six.vercel.app
